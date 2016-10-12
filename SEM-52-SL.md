@@ -2,15 +2,16 @@
 
 The SEM 52 SL is a small power radio for military purposes in the German Army. It was issued in 1995 and succeeds the SEM 52 S. As a modern radio it can transmit voice and data. To transmit voice a built-in loudspeaker / microphone is used. An external microphone can also be connected. The frequency band is from 46 to 65,975 MHz. The channel spacing is 25 KHz. 800 channels are available.
 
-1. [Technical Data](http://http://gitlab.idi-systems.com/idi-systems/acre2-public/wikis/SEM52SL#technical-data)
-2. [Basic Operation]
-	1. [Interface]
-	2. [Volume Control Knob](http://gitlab.idi-systems.com/idi-systems/acre2-public/wikis/SEM52SL#power-volume-control-knob)
-	3. [Channel Knob] (http://gitlab.idi-systems.com/idi-systems/acre2-public/wikis/SEM52SL#channel-knob)
-	4. [LCD Display Screen] (http://gitlab.idi-systems.com/idi-systems/acre2-public/wikis/SEM52SL#channel-knob)
-2. [In-depth Operation]
-	1. [Programming]
-3. [Mission Editor Reference]
+1. [Technical Data](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#technical-data)
+2. [Basic Operation](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#basic-operation)
+	1. [Interface](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#interface)
+	2. [Volume Control Knob](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#power-volume-control-knob)
+	3. [Channel Knob](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#channel-knob)
+	4. [LCD Display Screen](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#lcd-display-screen)
+2. [In-depth Operation](https://github.com/Raspu86/acre2/wiki/SEM-52-SL/_edit#in-depth-operation)
+	1. [Programming](https://github.com/Raspu86/acre2/wiki/SEM-52-SL/_edit#programming)
+3. [Mission Editor Reference]()
+4. [Further Reading](https://github.com/Raspu86/acre2/wiki/SEM-52-SL/_edit#further-reading--external-links)
 
 
 ## Technical Data
@@ -76,7 +77,7 @@ object [addItemCargoGlobal](https://community.bistudio.com/wiki/addItemCargoGlob
 
 ## Further Reading / External Links
 
-Greenradio.de: hhttp://www.greenradio.de/e_sem52sl.htm
+Greenradio.de: http://www.greenradio.de/e_sem52sl.htm
 
 Youtube Instructional Video: https://www.youtube.com/watch?v=TPzkBB-UWBg (German)
 
