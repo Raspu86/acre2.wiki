@@ -36,6 +36,8 @@ The radio can be turned on (EIN) and off (AUS). Left clicking the knob will incr
 
 The SEM 52 SL has 12 + 1 (Channel H) programmable channel presets. Channel H is volatile and the programmed frequency will be lost if you turn off your radio.
 
+If a channel has been active for more than 3 seconds it will become the active one. If you turn your radio to on (EIN) this channel will bee shown in the LCD.
+
 Channel P is used for programming the radio.
 
 ### LCD Display Screen
@@ -43,9 +45,9 @@ The LCD display shows the current frequency if you have a channel preset selecte
 
 ## In-Depth Operation
 ### Programming
-The SEM 52 SL can be programmed by turning the channel preset knob to P.
+The SEM 52 SL can be programmed by turning the channel preset knob to H.
 
-Upon selecting channel P the to be programmed channel can be selected by turning the volume knob one step to the right to increase the preset number or one step to the left to decrease it. The channel preset will increment / decrement automatically.
+Upon selecting channel H the to be programmed channel can be selected by turning the volume knob one step to the right to increase the preset number or one step to the left to decrease it. The channel preset will increment / decrement automatically.
 
 If your desired Channel is flashing in the display, press the PTT button once to enter the frequency. The MHz digits will start to flash. You can increase / decrease the MHz by turning the volume knob one step to the left or right. The MHz will change in 1 MHz steps. If you have reached your desired MHz press the PTT button once. The KHz will start to flash. You can now select the desired KHz accordingly. The KHz are set in 25 KHz steps. If you are finished press the PTT button once to save and exit the programming mode for the selected channel.
 
