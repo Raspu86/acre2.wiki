@@ -5,7 +5,7 @@ The SEM 52 SL is a small power radio for military purposes in the German Army. I
 1. [Technical Data](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#technical-data)
 2. [Basic Operation](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#basic-operation)
 	1. [Interface](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#interface)
-	2. [Volume Control Knob](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#power-volume-control-knob)
+	2. [Volume Control Knob](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#volume-control-knob)
 	3. [Channel Knob](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#channel-knob)
 	4. [LCD Display Screen](https://github.com/Raspu86/acre2/wiki/SEM-52-SL#lcd-display-screen)
 2. [In-depth Operation](https://github.com/Raspu86/acre2/wiki/SEM-52-SL/_edit#in-depth-operation)
